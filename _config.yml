@@ -3,10 +3,10 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: DZ博客
-subtitle: '专注游戏开发和技术分享'
-description: '展示Unity项目、技术博客与开发心得'
-keywords: Uniyt，游戏开发，C#，WebGl，3D技术
+title:  DZ博客
+subtitle:  专注游戏开发和技术分享
+description:  展示Unity项目、技术博客与开发心得
+keywords:  Uniyt，游戏开发，C#，WebGl，3D技术
 author: DZ
 language: zh-CN
 timezone: ''
@@ -102,6 +102,6 @@ theme: landscape
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
-  type: git
-  repo: https://github.com/huangdzer/unity-showcase.git
-  branch: main
+  type:  git
+  repo:  https://github.com/huangdzer/unity-showcase.git
+  branch:  main
