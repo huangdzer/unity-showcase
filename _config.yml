@@ -9,11 +9,12 @@ description:  展示Unity项目、技术博客与开发心得
 keywords:  Uniyt，游戏开发，C#，WebGl，3D技术
 author: DZ
 language: zh-CN
-timezone: ''
+timezone: 'Asia/Xiamen'
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: http://example.com
+url: https://huangdongzhu0001.gitee.io/unity-portfolio-gitee
+root: /unity-portfolio-gitee/  # 如果有仓库名，需要子路径
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
@@ -99,9 +100,22 @@ ignore:
 ## Themes: https://hexo.io/themes/
 theme: landscape
 
-# Deployment
-## Docs: https://hexo.io/docs/one-command-deployment
+# 部署配置 - Gitee专用
 deploy:
-  type:  git
-  repo:  https://github.com/huangdzer/unity-showcase.git
-  branch:  main
+  type: git
+  repo:
+    # Gitee仓库地址（HTTPS格式）
+    gitee: https://gitee.com/huangdongzhu0001/unity-portfolio-gitee.git
+  branch: master  # Gitee默认主分支是master，不是main！
+  message: "站点更新: {{ now('YYYY-MM-DD HH:mm:ss') }}"
+
+# 使用国内友好的CDN
+cdn:
+  enable: true
+  jquery: https://cdn.bootcdn.net/ajax/libs/jquery/3.6.1/jquery.min.js
+  fontawesome: https://cdn.bootcdn.net/ajax/libs/font-awesome/6.0.0/css/all.min.css
+
+# 禁用Google字体（国内无法访问）
+font:
+  enable: false
+  host:
